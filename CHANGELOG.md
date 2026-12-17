@@ -1,0 +1,25 @@
+# Changelog
+
+All notable changes to the Arta Blockchain Core Infrastructure will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [0.2.0] - 2026-12-18
+
+### Added
+- CHANGELOG.md (this file)
+- CONTRIBUTING.md - contributor guide
+- CODE_OF_CONDUCT.md - Contributor Covenant 2.1
+- .github/ISSUE_TEMPLATE/bug_report.md
+- .github/ISSUE_TEMPLATE/feature_request.md
+- .github/PULL_REQUEST_TEMPLATE.md
+
+## [0.1.0] - 2026-12-01
+
+### Added
+- Initial repository structure
+- docs/architecture.md - four-layer architecture overview
+- docs/roadmap/roadmap.md - development roadmap
+- specs/network.md - network specification
+- README.md, SECURITY.md, LICENSE
